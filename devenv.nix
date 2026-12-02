@@ -1,15 +1,11 @@
 {
   pkgs,
   lib,
-  config,
   options,
-  inputs,
   ...
 }:
 
 let
-  javascript = config.languages.javascript;
-
   devPackages = [
     pkgs.mdbook
     pkgs.mdbook-linkcheck2
@@ -36,7 +32,7 @@ let
   '';
 in
 {
-  name = "repo-template-changeme";
+  name = "github-fundamentals";
 
   packages = devPackages;
 
