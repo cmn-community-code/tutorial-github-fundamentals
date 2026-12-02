@@ -9,7 +9,7 @@ dev: _install
     bunx vite --open
 
 # Checks and formats the codebase
-check:
+check: _install
     bunx biome format --write .
     bunx svelte-check --fail-on-warnings
     bunx biome lint .
