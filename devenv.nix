@@ -12,6 +12,7 @@ let
     pkgs.git
     pkgs.just
     pkgs.jq
+    pkgs.gh
     pkgs.kb-check
   ];
 

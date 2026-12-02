@@ -1,28 +1,25 @@
 _default:
     @just --list --unsorted
 
-# Open the website in the browser; it updates on every save
+_install:
+    bun install --frozen-lockfile --silent
+
+# Open the website in the browser with hot reloading
 dev: _install
     bunx vite --open
 
-# Format all TypeScript and JSON
-fmt: _install
+# Checks and formats the codebase
+check:
     bunx biome format --write .
-
-# Typecheck TypeScript and Svelte files and lint TypeScript
-lint: _install
     bunx svelte-check --fail-on-warnings
     bunx biome lint .
-
-# Verify formatting and lints without changing anything
-check: lint
     bunx biome format .
 
 # Build the website into dist/
 build: _install
     bunx vite build
 
-# Serve the documentation for this repository
+# Open the documentation in the browser
 docs:
     @kb-check lint --fix docs
     @mdbook serve
@@ -30,6 +27,3 @@ docs:
 # Job that is run on every commit in CI
 ci: check build
     @kb-check lint docs
-
-_install:
-    bun install --frozen-lockfile --silent
