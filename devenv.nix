@@ -45,6 +45,8 @@ in
     };
   };
 
+  cachix.pull = [ "definedonce" ];
+
   enterShell = ''
     ${printPackages "Development packages" devPackages}
     ${printPackages "Language packages" languagePackages}
