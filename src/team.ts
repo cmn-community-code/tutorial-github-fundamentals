@@ -28,6 +28,7 @@ export const team: Colleague[] = [
   {
     name: "RobWoutering",
     role: "Workshop participant",
-    message: "Hallo! Dit is mijn eerste pull request.",
+    message:
+      "Van ‘help’ naar GitHub met Max 🚀 Samen bouwen, wijzigingen bijhouden en met vertrouwen experimenteren. Max laat je zien hoe GitHub werkt — stap voor stap, met ruimte om zelf te proberen!",
   },
 ];
