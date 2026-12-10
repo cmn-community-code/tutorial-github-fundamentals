@@ -15,4 +15,9 @@ export const team: Colleague[] = [
     role: "Workshop participant",
     message: "Hello from my first PR!",
   },
+  {
+    name: "Danny",
+    role: "DTP'er",
+    message: "Hallo vanuit mijn eerste PR!",
+  },
 ];
