@@ -25,4 +25,10 @@ export const team: Colleague[] = [
     role: "Workshop participant",
     message: "Let's a go",
   },
+  {
+    name: "RobWoutering",
+    role: "Workshop participant",
+    message:
+      "Van ‘help’ naar GitHub met Max 🚀 Samen bouwen, wijzigingen bijhouden en met vertrouwen experimenteren. Max laat je zien hoe GitHub werkt — stap voor stap, met ruimte om zelf te proberen!",
+  },
 ];
